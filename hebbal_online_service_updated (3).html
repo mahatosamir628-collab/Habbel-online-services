@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hebbal Online Service</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,"Noto Sans Bengali",sans-serif;background:#f5f7fb;color:#172033;line-height:1.6}
+header{background:linear-gradient(135deg,#075985,#0ea5e9);color:#fff;padding:18px 5%;position:sticky;top:0;z-index:10;box-shadow:0 3px 12px #0002}
+.nav{max-width:1100px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.logo{font-size:24px;font-weight:800}
+nav a{color:white;text-decoration:none;margin-left:18px;font-weight:600}
+.hero{background:linear-gradient(135deg,#e0f2fe,#fff);padding:70px 5%;text-align:center}
+.hero h1{font-size:42px;color:#075985;margin-bottom:10px}
+.hero p{font-size:18px;max-width:700px;margin:0 auto 25px}
+.btn{display:inline-block;background:#0284c7;color:#fff;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:700;margin:5px}
+.btn.alt{background:#16a34a}
+section{max-width:1100px;margin:auto;padding:55px 5%}
+.title{text-align:center;margin-bottom:30px}
+.title h2{font-size:30px;color:#075985}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{background:white;padding:25px;border-radius:15px;box-shadow:0 5px 18px #00000012;border:1px solid #e5e7eb}
+.card .icon{font-size:32px;margin-bottom:8px}
+.card h3{margin-bottom:8px}
+.contact{background:#075985;color:white}
+.contact .title h2{color:white}
+form{max-width:650px;margin:auto;background:white;padding:25px;border-radius:15px;color:#172033}
+input,textarea,select{width:100%;padding:12px;margin:8px 0 14px;border:1px solid #cbd5e1;border-radius:8px;font-size:15px}
+button{border:0;cursor:pointer}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:25px}
+@media(max-width:700px){nav{display:none}.hero h1{font-size:32px}.hero{padding:50px 5%}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="nav">
+<div class="logo">Hebbal Online Service</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="hero" id="home">
+<h1>Hebbal Online Service</h1>
+<p>অনলাইন ফর্ম, সরকারি পরিষেবা ও বিভিন্ন ডিজিটাল কাজের জন্য সহজ ও নির্ভরযোগ্য সহায়তা।</p>
+<a class="btn" href="#services">আমাদের পরিষেবা</a>
+<a class="btn alt" href="#contact">যোগাযোগ করুন</a>
+</section>
+
+<section id="services">
+<div class="title">
+<h2>আমাদের পরিষেবা</h2>
+<p>আপনার প্রয়োজন অনুযায়ী অনলাইন পরিষেবা</p>
+</div>
+<div class="grid">
+<div class="card"><div class="icon">📝</div><h3>Online Form Fill-up</h3><p>বিভিন্ন অনলাইন ফর্ম পূরণে সহায়তা।</p></div>
+<div class="card"><div class="icon">🪪</div><h3>Aadhaar / PAN</h3><p>প্রযোজ্য অনলাইন আবেদন ও সংশোধন সংক্রান্ত সহায়তা।</p></div>
+<div class="card"><div class="icon">🏦</div><h3>Banking Service</h3><p>অনুমোদিত ডিজিটাল ও ব্যাংকিং পরিষেবায় সহায়তা।</p></div>
+<div class="card"><div class="icon">📄</div><h3>Certificate Service</h3><p>বিভিন্ন সার্টিফিকেটের আবেদন সংক্রান্ত সহায়তা।</p></div>
+<div class="card"><div class="icon">🏡</div><h3>Land Service</h3><p>জমির রেকর্ড, আবেদন ও মিউটেশন সংক্রান্ত তথ্য সহায়তা।</p></div>
+<div class="card"><div class="icon">💻</div><h3>Digital Service</h3><p>প্রিন্ট, স্ক্যান, অনলাইন আবেদন ও অন্যান্য ডিজিটাল কাজ।</p></div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="title"><h2>যোগাযোগ করুন</h2><p>আপনার তথ্য পাঠান, আমরা যোগাযোগ করব।</p></div>
+<form onsubmit="sendMessage(event)">
+<label>নাম</label>
+<input id="name" required placeholder="আপনার নাম">
+<label>মোবাইল নম্বর</label>
+<input id="phone" required type="tel" placeholder="মোবাইল নম্বর">
+<label>কোন পরিষেবা দরকার?</label>
+<select id="service">
+<option>Online Form Fill-up</option>
+<option>Aadhaar / PAN</option>
+<option>Banking Service</option>
+<option>Certificate Service</option>
+<option>Land Service</option>
+<option>Other</option>
+</select>
+<label>মেসেজ</label>
+<textarea id="message" rows="4" placeholder="আপনার প্রয়োজন লিখুন"></textarea>
+<button class="btn" type="submit">WhatsApp-এ পাঠান</button>
+</form>
+</section>
+</main>
+
+<footer>
+<p>© 2026 Hebbal Online Service. All Rights Reserved.</p>
+<p>সঠিক ও অনুমোদিত পরিষেবার জন্য সংশ্লিষ্ট সরকারি/অফিসিয়াল পোর্টাল ব্যবহার করুন।</p>
+</footer>
+
+<script>
+function sendMessage(e){
+ e.preventDefault();
+ const name=document.getElementById("name").value;
+ const phone=document.getElementById("phone").value;
+ const service=document.getElementById("service").value;
+ const msg=document.getElementById("message").value;
+ // এখানে আপনার WhatsApp নম্বর বসান: 91XXXXXXXXXX
+ const whatsapp="918710086431";
+ const text=`Hebbal Online Service%0Aনাম: ${name}%0Aমোবাইল: ${phone}%0Aপরিষেবা: ${service}%0Aমেসেজ: ${msg}`;
+ window.open(`https://wa.me/${whatsapp}?text=${text}`,"_blank");
+}
+</script>
+</body>
+</html>
